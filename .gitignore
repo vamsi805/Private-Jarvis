@@ -1,0 +1,134 @@
+# OSX
+.DS_Store
+._*
+
+# Xcode
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+**/.xcode.env.local
+
+# Android/IntelliJ
+build/
+.idea
+.idea/
+.gradle
+local.properties
+*.iml
+*.hprof
+.cxx/
+*.keystore
+!debug.keystore
+.kotlin/
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# pnpm
+.pnpm-store/
+
+# Turborepo
+.turbo/
+dist/
+build/
+out/
+
+# Dependencies
+packages/*/node_modules/
+apps/*/node_modules/
+services/*/node_modules/
+
+# React Native
+apps/mobile/.expo/
+apps/mobile/dist/
+apps/mobile/.metro-health-check*
+apps/mobile/*.jsbundle
+apps/mobile/android/app/build/
+apps/mobile/android/build/
+apps/mobile/android/.gradle/
+apps/mobile/ios/Pods/
+apps/mobile/ios/build/
+apps/mobile/ios/*.xcworkspace
+!apps/mobile/ios/*.xcworkspace/
+apps/mobile/ios/*.xcodeproj
+!apps/mobile/ios/*.xcodeproj/
+
+# Fastlane
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# Ruby / CocoaPods
+vendor/bundle/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+*.tmp
+
+# Temporary files
+*.temp
+*.bak
+*.orig
+
+# Build outputs
+dist/
+build/
+out/
+*.apk
+*.aab
+*.ipa
+
+# Turbo cache
+.turbo
+
+# Leak files
+*~
+\#*
+.*.orig
+
+# Private/sensitive files
+*.p12
+*.key
+*.mobileprovision
+
+# Android signing
+apps/mobile/android/app/*.jks
+apps/mobile/android/app/*.keystore

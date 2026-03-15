@@ -1,0 +1,20 @@
+{
+  "name": "@private-jarvis/assistant-core",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "react-native-mmkv": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@private-jarvis/contracts": "workspace:*",
+    "react-native": "^0.84.0"
+  }
+}

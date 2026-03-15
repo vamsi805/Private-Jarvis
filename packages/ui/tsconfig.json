@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "lib": ["ES2020", "DOM"],
+    "jsx": "react",
+    "declaration": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./dist",
+    "paths": {
+      "@private-jarvis/contracts": ["../contracts/src/index.ts"],
+      "@private-jarvis/contracts/*": ["../contracts/src/*"],
+      "@private-jarvis/assistant-core": ["../assistant-core/src/index.ts"],
+      "@private-jarvis/assistant-core/*": ["../assistant-core/src/*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
